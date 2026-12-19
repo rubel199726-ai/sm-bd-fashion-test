@@ -1,6 +1,6 @@
 name = "sm-bd-fashion"
 main = "worker.js"
-compatibility_date = "2026-12-08"
+compatibility_date  "2026-12-08"
 
 [assets]
 directory = "."
