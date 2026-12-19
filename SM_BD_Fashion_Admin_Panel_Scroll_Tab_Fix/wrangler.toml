@@ -1,9 +1,9 @@
 name = "sm-bd-fashion"
-main = "src/worker.js"
+main = "worker.js"
 compatibility_date = "2026-12-08"
 
 [assets]
-directory = "./public"
+directory = "."
 binding = "ASSETS"
 
 [[d1_databases]]
