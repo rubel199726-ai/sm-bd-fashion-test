@@ -1,0 +1,17 @@
+{
+  "name": "SM BD Fashion",
+  "short_name": "SM BD Fashion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16834a",
+  "description": "SM BD Fashion online shop",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "520x347",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

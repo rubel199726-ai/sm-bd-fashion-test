@@ -1,0 +1,16 @@
+name = "sm-bd-fashion"
+main = "src/worker.js"
+compatibility_date = "2026-12-08"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sm-bd-fashion-db"
+database_id = "b60ad279-cfbb-473c-bd95-2ed82a216a70"
+
+
+[vars]
+STORE_NAME = "SM BD Fashion"

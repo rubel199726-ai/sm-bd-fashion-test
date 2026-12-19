@@ -1,0 +1,11 @@
+{
+  "name": "sm-bd-fashion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute sm-bd-fashion-db --file=./schema.sql"
+  }
+}
